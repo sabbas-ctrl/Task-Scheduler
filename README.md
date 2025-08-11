@@ -29,8 +29,10 @@ It uses a **Priority Queue** implemented with a **Min Heap** (based on linked li
 
 ## 📂 Project Structure
 ```
-task_scheduler.cpp   # Main source code
-README.md            # Documentation
+.gitignore
+LICENSE
+README.md
+Scheduler.cpp
 ```
 You can add other files (e.g., `.gitignore`) if needed.
 
